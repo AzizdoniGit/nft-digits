@@ -160,7 +160,8 @@ const nft = new Map([
   ],
 ]);
 
-nft.forEach((value, key,) => {
+// script.js is also loaded on pages without the card list
+if (List) nft.forEach((value, key,) => {
   List.innerHTML += `
     <div data-aos="fade-up" class="card_child">
     <img class="img_card card_img_is" src="${value}" alt="">

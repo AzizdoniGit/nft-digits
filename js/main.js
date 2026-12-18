@@ -9,7 +9,7 @@ hamMenuIcon.addEventListener("click", () => {
 navLinks.forEach((navLinks) => {
   navLinks.addEventListener("click", () => {
     navBar.classList.remove("active");
-    hamMenuIcon.classList.toggle("fa-times");
+    hamMenuIcon.classList.remove("fa-times");
   });
 });
 
@@ -36,3 +36,18 @@ collapsibleButtons.forEach((collapsibleButton) => {
   });
 });
 
+// Login / Sign up: the site has no server. Without this the browser sent the
+// form as a GET request and put the email and password into the address bar.
+document.querySelectorAll(".main form").forEach((form) => {
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const button = form.querySelector("button");
+    const text = button.textContent;
+    button.textContent = "Demo: no server";
+    button.disabled = true;
+    setTimeout(() => {
+      button.textContent = text;
+      button.disabled = false;
+    }, 2500);
+  });
+});
