@@ -1324,3 +1324,8 @@ input[name="star"]:checked + label {
     padding-right: 1.5rem;
   }
 }
+
+/* "Powered by Netlify" badge that Netlify injects on the free plan */
+#nl-badge-frame {
+  display: none !important;
+}

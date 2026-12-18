@@ -127,3 +127,7 @@
 	text-align: center;
 	margin: 2rem auto;
   }
+/* "Powered by Netlify" badge that Netlify injects on the free plan */
+#nl-badge-frame {
+  display: none !important;
+}
