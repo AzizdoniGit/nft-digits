@@ -1,0 +1,131 @@
+.main{
+	width: 350px;
+	height: 500px;
+	background: red;
+	overflow: hidden;
+	background: url("https://doc-08-2c-docs.googleusercontent.com/docs/securesc/68c90smiglihng9534mvqmq1946dmis5/fo0picsp1nhiucmc0l25s29respgpr4j/1631524275000/03522360960922298374/03522360960922298374/1Sx0jhdpEpnNIydS4rnN4kHSJtU1EyWka?e=view&authuser=0&nonce=gcrocepgbb17m&user=03522360960922298374&hash=tfhgbs86ka6divo3llbvp93mg4csvb38") no-repeat center/ cover;
+	border-radius: 10px;
+	box-shadow: 5px 20px 50px #000;
+}
+#chk{
+	display: none;
+}
+.signup{
+	position: relative;
+	width:100%;
+	height: 100%;
+}
+
+.parent_logs{
+	display: flex;
+	justify-content: center;
+	margin-top: 5%;
+}
+
+.chsa{
+	color: #fff;
+	font-size: 1.9em;
+	justify-content: center;
+	display: flex;
+	margin: 60px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: .5s ease-in-out;
+	border-top-left-radius: 40px;
+	border-top-right-radius: 40px;
+}
+.reg{
+	width: 60%;
+	height: 20px;
+	background: #e0dede;
+	justify-content: center;
+	display: flex;
+	margin: 20px auto;
+	padding: 15px 10px;
+	border: none;
+	outline: none;
+	border-radius: 5px;
+}
+.button__sw {
+	display: flex;
+	margin: auto;
+	cursor: pointer;
+	background: #d3f85a;
+	border-radius: 8px;
+	padding: 12px 40px;
+	border: none;
+	color: #090f1d;
+	font-weight: 700;
+	transition: 400ms;
+  }
+
+  
+.button__sw:hover {
+	background-color: #d3f85a00;
+	color: #6f8a16;
+	border: 1px solid #6f8a16;
+  }
+  
+.login{
+	height: 460px;
+	background: #eee;
+	border-radius: 60% / 10%;
+	transform: translateY(-180px);
+	transition: .8s ease-in-out;
+}
+.login .chsa{
+	color: #ffffff;
+	transform: scale(.6);
+}
+
+#chk:checked ~ .login{
+	transform: translateY(-500px);
+}
+#chk:checked ~ .login label{
+	transform: scale(1);	
+}
+#chk:checked ~ .signup label{
+	transform: scale(.6);
+}
+
+.page_404 {
+	padding: 40px 0;
+	background: #fff;
+	font-family: "Arvo", serif;
+  }
+  
+  .page_404 img {
+	width: 100%;
+  }
+  
+  .four_zero_four_bg {
+	background-image: url(https://cdn.dribbble.com/users/285475/screenshots/2083086/dribbble_1.gif);
+	background-repeat: no-repeat;
+	background-size: contain;
+	height: 400px;
+	background-position: center;
+  }
+  
+  .four_zero_four_bg h1 {
+	font-size: 80px;
+  }
+  
+  .four_zero_four_bg h3 {
+	font-size: 80px;
+  }
+  
+  .link_404 {
+	color: #fff !important;
+	padding: 10px 20px;
+	background: #39ac31;
+	margin: 20px 0;
+	display: inline-block;
+  }
+  .contant_box_404 {
+	margin-top: -50px;
+  }
+
+  .text-center{
+	text-align: center;
+	margin: 2rem auto;
+  }

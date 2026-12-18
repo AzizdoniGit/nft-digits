@@ -1,0 +1,6 @@
+{
+    "prettier.bracketSameLine": true,
+    "prettier.endOfLine": "auto",
+    "prettier.jsxSingleQuote": true,
+    "liveServer.settings.port": 5501
+}
